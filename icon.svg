@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Fundo Navy sólido compatível com "any" e "maskable" (mesma família visual do NEXUS FP) -->
+  <rect width="512" height="512" fill="#003049"/>
+
+  <!-- Haltere geométrico inclinado a 45° dentro da zona segura maskable -->
+  <g transform="rotate(-45 256 256)">
+    <!-- Eixo central -->
+    <line x1="98" y1="256" x2="414" y2="256" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+
+    <!-- Anilhas esquerdas -->
+    <line x1="112" y1="202" x2="112" y2="310" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+    <line x1="158" y1="172" x2="158" y2="340" stroke="#FFFFFF" stroke-width="36" stroke-linecap="round"/>
+
+    <!-- Anilhas direitas -->
+    <line x1="354" y1="172" x2="354" y2="340" stroke="#FFFFFF" stroke-width="36" stroke-linecap="round"/>
+    <line x1="400" y1="202" x2="400" y2="310" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+
+    <!-- Núcleo Crimson com anel branco (assinatura visual do ecossistema NEXUS) -->
+    <circle cx="256" cy="256" r="46" fill="#FFFFFF"/>
+    <circle cx="256" cy="256" r="30" fill="#92140C"/>
+  </g>
+</svg>
