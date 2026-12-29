@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "NEXUS GYM // Central de Treinos",
+  "short_name": "NEXUS GYM",
+  "description": "Central de treinos, fichas e progressão de cargas offline-first com sincronização no Google Drive e ponte automática com o NEXUS HUD.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#003049",
+  "theme_color": "#003049",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
